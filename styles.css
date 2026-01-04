@@ -1,0 +1,12 @@
+/* SIDERBAR */
+.all-btn button,
+.outputInfo button {
+  background-color: #144985;
+  color: #fff;
+  padding: 10px;
+  border: none;
+}
+.all-btn button:hover,
+.outputInfo button:hover {
+  background-color: #1a5daa;
+}
